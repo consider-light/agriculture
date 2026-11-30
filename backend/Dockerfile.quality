@@ -1,0 +1,15 @@
+FROM maven:3.9.9-eclipse-temurin-21 AS verify
+WORKDIR /app
+COPY pom.xml .
+RUN mvn -B -q -DskipTests dependency:go-offline
+COPY src ./src
+RUN mvn -B verify
+FROM eclipse-temurin:21-jre-alpine AS runtime
+WORKDIR /app
+ENV TZ=Asia/Shanghai
+COPY --from=verify /app/target/grain-shield-backend-1.0.0.jar /app/app.jar
+COPY --from=verify /app/target/site/jacoco /app/quality/jacoco
+COPY --from=verify /app/target/surefire-reports /app/quality/surefire
+EXPOSE 8080
+ENTRYPOINT ["java","-jar","/app/app.jar"]
+

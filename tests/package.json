@@ -1,0 +1,11 @@
+{
+  "name": "grain-erp-acceptance",
+  "private": true,
+  "scripts": {
+    "browser": "node browser-tests.cjs",
+    "scroll": "node bulk-scroll.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
