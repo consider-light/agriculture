@@ -1,0 +1,819 @@
+{
+  "time": "2026-12-01T00:53:25.284Z",
+  "base": "http://127.0.0.1:8088",
+  "checks": [
+    {
+      "name": "ranking 1920 actual canvas tick labels captured",
+      "pass": true
+    },
+    {
+      "name": "ranking 1920 ticks have at least 5px clearance",
+      "pass": true
+    },
+    {
+      "name": "ranking 1920 all labels stay within canvas",
+      "pass": true
+    },
+    {
+      "name": "ranking 1440 actual canvas tick labels captured",
+      "pass": true
+    },
+    {
+      "name": "ranking 1440 ticks have at least 5px clearance",
+      "pass": true
+    },
+    {
+      "name": "ranking 1440 all labels stay within canvas",
+      "pass": true
+    },
+    {
+      "name": "ranking 1366 actual canvas tick labels captured",
+      "pass": true
+    },
+    {
+      "name": "ranking 1366 ticks have at least 5px clearance",
+      "pass": true
+    },
+    {
+      "name": "ranking 1366 all labels stay within canvas",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 0 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 0 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 1 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 1 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 2 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 plan 2 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 0 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 0 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 1 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 1 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 2 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 plan 2 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 0 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 0 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 1 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 1 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 2 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 plan 2 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 0 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 0 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 1 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 1 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 2 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 plan 2 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1024 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 0 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 0 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 1 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 1 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 2 every text range visible",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 plan 2 no internal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "no JavaScript errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "evidence": [
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "ranking": {
+        "height": 282,
+        "width": 393,
+        "all": [
+          {
+            "text": "蔡甸区",
+            "left": 22,
+            "right": 53,
+            "top": 40.875,
+            "bottom": 50.875
+          },
+          {
+            "text": "江汉区",
+            "left": 22,
+            "right": 53,
+            "top": 100.375,
+            "bottom": 110.375
+          },
+          {
+            "text": "武昌区",
+            "left": 22,
+            "right": 53,
+            "top": 158.875,
+            "bottom": 168.875
+          },
+          {
+            "text": "东西湖区",
+            "left": 12,
+            "right": 53,
+            "top": 217.375,
+            "bottom": 227.375
+          },
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 261.625,
+            "bottom": 269.625
+          },
+          {
+            "text": "2千",
+            "left": 128.06787109375,
+            "right": 143.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "4千",
+            "left": 198.06787109375,
+            "right": 214.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "6千",
+            "left": 270.06787109375,
+            "right": 285.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "8千",
+            "left": 341.06787109375,
+            "right": 356.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "6510",
+            "left": 301.1050109863281,
+            "right": 324.6977844238281,
+            "top": 41.875,
+            "bottom": 49.875
+          },
+          {
+            "text": "6212",
+            "left": 290.5260009765625,
+            "right": 314.1187744140625,
+            "top": 100.375,
+            "bottom": 108.375
+          },
+          {
+            "text": "5666",
+            "left": 271.14300537109375,
+            "right": 294.73577880859375,
+            "top": 158.875,
+            "bottom": 166.875
+          },
+          {
+            "text": "1393",
+            "left": 119.45149993896484,
+            "right": 143.04427337646484,
+            "top": 217.375,
+            "bottom": 225.375
+          }
+        ],
+        "ticks": [
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 261.625,
+            "bottom": 269.625
+          },
+          {
+            "text": "2千",
+            "left": 128.06787109375,
+            "right": 143.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "4千",
+            "left": 198.06787109375,
+            "right": 214.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "6千",
+            "left": 270.06787109375,
+            "right": 285.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          },
+          {
+            "text": "8千",
+            "left": 341.06787109375,
+            "right": 356.93212890625,
+            "top": 261.625,
+            "bottom": 271.625
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "ranking": {
+        "height": 222,
+        "width": 289,
+        "all": [
+          {
+            "text": "蔡甸区",
+            "left": 22,
+            "right": 53,
+            "top": 33.375,
+            "bottom": 43.375
+          },
+          {
+            "text": "江汉区",
+            "left": 22,
+            "right": 53,
+            "top": 77.875,
+            "bottom": 87.875
+          },
+          {
+            "text": "武昌区",
+            "left": 22,
+            "right": 53,
+            "top": 121.375,
+            "bottom": 131.375
+          },
+          {
+            "text": "东西湖区",
+            "left": 12,
+            "right": 53,
+            "top": 164.875,
+            "bottom": 174.875
+          },
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 201.625,
+            "bottom": 209.625
+          },
+          {
+            "text": "2千",
+            "left": 102.06787109375,
+            "right": 117.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "4千",
+            "left": 146.06787109375,
+            "right": 162.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "6千",
+            "left": 192.06787109375,
+            "right": 207.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "8千",
+            "left": 237.06787109375,
+            "right": 252.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "6510",
+            "left": 216.47500610351562,
+            "right": 240.06777954101562,
+            "top": 34.375,
+            "bottom": 42.375
+          },
+          {
+            "text": "6212",
+            "left": 209.77000427246094,
+            "right": 233.36277770996094,
+            "top": 77.875,
+            "bottom": 85.875
+          },
+          {
+            "text": "5666",
+            "left": 197.48500061035156,
+            "right": 221.07777404785156,
+            "top": 121.375,
+            "bottom": 129.375
+          },
+          {
+            "text": "1393",
+            "left": 101.34249877929688,
+            "right": 124.93527221679688,
+            "top": 164.875,
+            "bottom": 172.875
+          }
+        ],
+        "ticks": [
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 201.625,
+            "bottom": 209.625
+          },
+          {
+            "text": "2千",
+            "left": 102.06787109375,
+            "right": 117.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "4千",
+            "left": 146.06787109375,
+            "right": 162.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "6千",
+            "left": 192.06787109375,
+            "right": 207.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          },
+          {
+            "text": "8千",
+            "left": 237.06787109375,
+            "right": 252.93212890625,
+            "top": 201.625,
+            "bottom": 211.625
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 1366,
+        "height": 768
+      },
+      "ranking": {
+        "height": 178,
+        "width": 272,
+        "all": [
+          {
+            "text": "蔡甸区",
+            "left": 22,
+            "right": 53,
+            "top": 27.875,
+            "bottom": 37.875
+          },
+          {
+            "text": "江汉区",
+            "left": 22,
+            "right": 53,
+            "top": 61.375,
+            "bottom": 71.375
+          },
+          {
+            "text": "武昌区",
+            "left": 22,
+            "right": 53,
+            "top": 93.875,
+            "bottom": 103.875
+          },
+          {
+            "text": "东西湖区",
+            "left": 12,
+            "right": 53,
+            "top": 126.375,
+            "bottom": 136.375
+          },
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 157.625,
+            "bottom": 165.625
+          },
+          {
+            "text": "2千",
+            "left": 97.81787109375,
+            "right": 113.68212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "4千",
+            "left": 137.56787109375,
+            "right": 154.43212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "6千",
+            "left": 179.31787109375,
+            "right": 195.18212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "8千",
+            "left": 220.06787109375,
+            "right": 235.93212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "6544",
+            "left": 203.33399963378906,
+            "right": 226.92677307128906,
+            "top": 28.875,
+            "bottom": 36.875
+          },
+          {
+            "text": "6212",
+            "left": 196.5695037841797,
+            "right": 220.1622772216797,
+            "top": 61.375,
+            "bottom": 69.375
+          },
+          {
+            "text": "5666",
+            "left": 185.4447479248047,
+            "right": 209.0375213623047,
+            "top": 93.875,
+            "bottom": 101.875
+          },
+          {
+            "text": "1393",
+            "left": 98.38237762451172,
+            "right": 121.97515106201172,
+            "top": 126.375,
+            "bottom": 134.375
+          }
+        ],
+        "ticks": [
+          {
+            "text": "0",
+            "left": 62.06787109375,
+            "right": 68.06787109375,
+            "top": 157.625,
+            "bottom": 165.625
+          },
+          {
+            "text": "2千",
+            "left": 97.81787109375,
+            "right": 113.68212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "4千",
+            "left": 137.56787109375,
+            "right": 154.43212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "6千",
+            "left": 179.31787109375,
+            "right": 195.18212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          },
+          {
+            "text": "8千",
+            "left": 220.06787109375,
+            "right": 235.93212890625,
+            "top": 157.625,
+            "bottom": 167.625
+          }
+        ]
+      }
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "plan": 0,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 1037,
+        "clientWidth": 1037
+      }
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "plan": 1,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 1037,
+        "clientWidth": 1037
+      }
+    },
+    {
+      "size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "plan": 2,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 1037,
+        "clientWidth": 1037
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "plan": 0,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 769,
+        "clientWidth": 769
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "plan": 1,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 769,
+        "clientWidth": 769
+      }
+    },
+    {
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "plan": 2,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 769,
+        "clientWidth": 769
+      }
+    },
+    {
+      "size": {
+        "width": 1366,
+        "height": 768
+      },
+      "plan": 0,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 108,
+        "clientHeight": 108,
+        "scrollWidth": 729,
+        "clientWidth": 729
+      }
+    },
+    {
+      "size": {
+        "width": 1366,
+        "height": 768
+      },
+      "plan": 1,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 108,
+        "clientHeight": 108,
+        "scrollWidth": 729,
+        "clientWidth": 729
+      }
+    },
+    {
+      "size": {
+        "width": 1366,
+        "height": 768
+      },
+      "plan": 2,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 108,
+        "clientHeight": 108,
+        "scrollWidth": 729,
+        "clientWidth": 729
+      }
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768
+      },
+      "plan": 0,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 998,
+        "clientWidth": 998
+      }
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768
+      },
+      "plan": 1,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 998,
+        "clientWidth": 998
+      }
+    },
+    {
+      "size": {
+        "width": 1024,
+        "height": 768
+      },
+      "plan": 2,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 111,
+        "clientHeight": 111,
+        "scrollWidth": 998,
+        "clientWidth": 998
+      }
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "plan": 0,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 139,
+        "clientHeight": 139,
+        "scrollWidth": 364,
+        "clientWidth": 364
+      }
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "plan": 1,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 139,
+        "clientHeight": 139,
+        "scrollWidth": 364,
+        "clientWidth": 364
+      }
+    },
+    {
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "plan": 2,
+      "chain": {
+        "bad": [],
+        "scrollHeight": 139,
+        "clientHeight": 139,
+        "scrollWidth": 364,
+        "clientWidth": 364
+      }
+    }
+  ]
+}

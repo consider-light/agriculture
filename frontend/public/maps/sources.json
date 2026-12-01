@@ -1,0 +1,19 @@
+{
+  "boundarySource": "https://geo.datav.aliyun.com/areas_v3/bound/420100_full.json",
+  "districtCount": 13,
+  "sourceCoordinateSystem": "GCJ-02 (DataV boundary)",
+  "targetCoordinateSystem": "WGS84",
+  "conversion": "Approximate inverse GCJ-02; local alignment checked visually",
+  "rawBoundarySha256": "f03865cc55cf8d4e3b6cb581fdb199ef0405bbad817c8a652e2b72414dcc5aeb",
+  "basemap": "https://tiles.openfreemap.org/styles/dark",
+  "roadCount": 7,
+  "roadFailures": [],
+  "retrievedAt": "2026-11-30T09:02:05.456790+00:00",
+  "licenses": [
+    "OpenStreetMap ODbL; attribution required",
+    "OpenFreeMap / OpenMapTiles attribution retained"
+  ],
+  "facilityTruth": "Existing facility names and coordinates are SIMULATED or UNVERIFIED; no verified live GPS.",
+  "coordinateReference": "https://help.aliyun.com/en/datav/datav-7-0/user-guide/map-data-format-1",
+  "styleLicense": "https://github.com/hyperknot/openfreemap-styles/blob/main/styles/dark/LICENSE.md"
+}

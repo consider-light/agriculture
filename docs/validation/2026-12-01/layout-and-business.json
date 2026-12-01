@@ -1,0 +1,532 @@
+{
+  "base": "http://127.0.0.1:8088",
+  "time": "2026-12-01T00:53:35.712Z",
+  "checks": 129,
+  "results": [
+    {
+      "name": "alerts four core entries",
+      "pass": true
+    },
+    {
+      "name": "alerts real row count",
+      "pass": true
+    },
+    {
+      "name": "alerts first KPI matches API",
+      "pass": true
+    },
+    {
+      "name": "alerts all four KPIs match independent API calculation",
+      "pass": true
+    },
+    {
+      "name": "alerts ECharts rendered",
+      "pass": true
+    },
+    {
+      "name": "alerts native map rendered",
+      "pass": true
+    },
+    {
+      "name": "alerts business legend has no simulated vehicle label",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 headings fit",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "alerts 1920 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 headings fit",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "alerts 1440 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 headings fit",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "alerts 1366 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 headings fit",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "alerts 390 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "alerts selected row has matching highlight",
+      "pass": true
+    },
+    {
+      "name": "risk level filter count",
+      "pass": true
+    },
+    {
+      "name": "alerts status filter count",
+      "pass": true
+    },
+    {
+      "name": "alerts queue scrolls manually",
+      "pass": true
+    },
+    {
+      "name": "dispatch four core entries",
+      "pass": true
+    },
+    {
+      "name": "dispatch real row count",
+      "pass": true
+    },
+    {
+      "name": "dispatch first KPI matches API",
+      "pass": true
+    },
+    {
+      "name": "dispatch all four KPIs match independent API calculation",
+      "pass": true
+    },
+    {
+      "name": "dispatch ECharts rendered",
+      "pass": true
+    },
+    {
+      "name": "dispatch native map rendered",
+      "pass": true
+    },
+    {
+      "name": "dispatch business legend has no simulated vehicle label",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 headings fit",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1920 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 headings fit",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1440 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 fits viewport vertically",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 headings fit",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 map uses more than half of screen width",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 side panels align with center top and bottom",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 map has ample height",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "dispatch 1366 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 no page horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 headings fit",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 nonzero panels",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 action remains inside detail panel",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 map legend clears attribution",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 center panels share left and right edges",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 map credits have no English source text",
+      "pass": true
+    },
+    {
+      "name": "dispatch 390 source credits are not duplicated",
+      "pass": true
+    },
+    {
+      "name": "dispatch selected row has matching highlight",
+      "pass": true
+    },
+    {
+      "name": "dispatch grain filter count",
+      "pass": true
+    },
+    {
+      "name": "dispatch status filter count",
+      "pass": true
+    },
+    {
+      "name": "Data Center title changed exactly as requested",
+      "pass": true
+    },
+    {
+      "name": "Data Center source credit is Chinese",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1920 requested helper texts removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1920 footer gap removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1920 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1920 fits screen",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1920 map remains usable",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1440 requested helper texts removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1440 footer gap removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1440 fits screen",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1440 map remains usable",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1366 requested helper texts removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1366 footer gap removed",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1366 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1366 fits screen",
+      "pass": true
+    },
+    {
+      "name": "Data Center 1366 map remains usable",
+      "pass": true
+    },
+    {
+      "name": "existing Data Center still renders",
+      "pass": true
+    },
+    {
+      "name": "no browser JavaScript errors",
+      "pass": true
+    },
+    {
+      "name": "anonymous sees login or empty authenticated screen",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "alerts": 30,
+    "plans": 3,
+    "nodes": 12,
+    "routes": 8,
+    "inventories": 24,
+    "vehicles": 28
+  }
+}

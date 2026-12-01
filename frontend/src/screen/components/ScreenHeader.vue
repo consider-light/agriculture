@@ -8,7 +8,7 @@
   <span class="source-state" :class="{demo:!D.online.value}"><i></i>{{D.source.value}}</span>
   <button type="button" :aria-pressed="!autoScroll" @click="autoScroll=!autoScroll">{{autoScroll?'暂停滚动':'继续滚动'}}</button>
   <button type="button" :disabled="D.loading.value" @click="loadScreenData(true)">{{D.loading.value?'刷新中…':'刷新'}}</button>
-  <RouterLink class="admin-entry" to="/dashboard">管理后台 ↗</RouterLink>
+
  </div>
 </header>
 </template>
@@ -18,7 +18,7 @@ import dayjs from 'dayjs'
 import {useScreenData,loadScreenData} from '../useScreenData'
 defineProps({subtitle:String,active:String})
 const D=useScreenData(),autoScroll=inject('screenAutoScroll',ref(true))
-const navs=[{path:'/screen/overview',label:'运行总览'},{path:'/screen/alerts',label:'风险预警'},{path:'/screen/dispatch',label:'调度建议'}]
+const navs=[{path:'/screen/overview',label:'数据中心'},{path:'/screen/alerts',label:'风险预警'},{path:'/screen/dispatch',label:'应急调度'},{path:'/warehouse',label:'管理后台'}]
 const clock=ref(''),date=ref('');let timer
 function tick(){clock.value=dayjs().format('HH:mm:ss');date.value=dayjs().format('YYYY.MM.DD')+'  周'+'日一二三四五六'[dayjs().day()]}
 onMounted(()=>{tick();timer=setInterval(tick,1000)})

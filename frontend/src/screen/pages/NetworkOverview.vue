@@ -1,4 +1,4 @@
-<template><OperationScreen mode="overview"/></template>
+<template><TransportOverview/></template>
 <script setup>
-import OperationScreen from '../OperationScreen.vue'
+import TransportOverview from "../TransportOverview.vue"
 </script>

@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-01T00:53:25.284Z",
+  "runtime_files_identical_to_deployed_source": 178,
+  "layout_checks_passed": 129,
+  "readability_checks_passed": 45,
+  "javascript_errors": [],
+  "historical_comparison": "SKIP: clean publication checkout has no local pre-change baseline"
+}

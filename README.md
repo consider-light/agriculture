@@ -1,8 +1,27 @@
-# Agriculture · 粮食仓储 ERP
+# Agriculture · 粮食调度中心与仓储 ERP
 
 面向课程实验的粮食仓储管理系统。采用简洁的 ERP 工作台、业务单据、库存台账和审批界面，保留供应链监测大屏与调度辅助模块。
 
 ![ERP 工作台](docs/screens/erp-workbench.png)
+
+
+## 2026-12-01 最新界面
+
+四个核心板块：数据中心、风险预警、应急调度、管理后台。采用统一深蓝风格，分别展示运输、告警、资源缺口和调拨方案。
+
+- 数据中心：http://localhost:8088/screen/overview
+- 风险预警：http://localhost:8088/screen/alerts
+- 应急调度：http://localhost:8088/screen/dispatch
+- 管理后台：http://localhost:8088/warehouse
+
+![数据中心](docs/screens/data-center-current.png)
+![风险预警](docs/screens/risk-alerts-current.png)
+![应急调度](docs/screens/dispatch-current.png)
+
+地图采用武汉行政边界与道路缓存。SIM 车辆及运输任务由后端仿真生成，不代表实时 GPS，也不扣改仓储库存。在线底图需网络，来源保留中文署名与链接。
+
+已优化地图对齐、运量刻度间距及协同链路文字显示。启动命令仍为 docker compose up -d --build。
+详见[运输大屏说明](TRANSPORT_SCREEN.md)、[业务大屏说明](docs/OPERATIONS_SCREENS.md)和[浏览器测试](tests/operations-screen/README.md)。
 
 ## 快速启动
 

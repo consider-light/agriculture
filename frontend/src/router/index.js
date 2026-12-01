@@ -27,7 +27,7 @@ const routes = [
   /* ------- 深色大屏（全屏，无侧边栏） -------
      大屏作为系统主界面，可直接访问（便于演示/大屏投放）；
      如需强制登录，去掉各路由的 meta.public 即可。 */
-  { path: '/screen/overview', component: () => import('../screen/pages/NetworkOverview.vue'), meta: { title: '网络总览大屏', public: true } },
+  { path: '/screen/overview', component: () => import('../screen/pages/NetworkOverview.vue'), meta: { title: '数据中心', public: true } },
   { path: '/screen/basic', redirect: '/basic-data' },
   { path: '/screen/alerts', component: () => import('../screen/pages/AlertScreen.vue'), meta: { title: '风险预警大屏', public: true } },
   { path: '/screen/dispatch', component: () => import('../screen/pages/DispatchScreen.vue'), meta: { title: '应急调度大屏', public: true } },

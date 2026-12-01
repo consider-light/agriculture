@@ -69,3 +69,7 @@ PLAYWRIGHT_MODULE 可指向已有Playwright模块。浏览器脚本检查15项�
 
 检查点、数据库、会话、原始测试日志和构建产物均在 .gitignore 中排除。
 重复生成演示数据使用相同输出目录，保留检查点；遇到未确认的业务写入，脚本会停止，检查现场后再处理。
+
+## 6. 最新业务大屏
+
+数据中心、风险预警、应急调度的只读可视化验收见 [operations-screen/README.md](operations-screen/README.md)。保留上述隔离实例和已有写入测试。
