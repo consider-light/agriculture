@@ -1,0 +1,61 @@
+{
+  "variety": "大米",
+  "id": "6",
+  "response": {
+    "code": 0,
+    "msg": "success",
+    "timestamp": 1796140058594,
+    "data": "mpyohxmjvbg8akhcsh4AV70Veuykv++X/yhmpaIPJPnJDkPYe/ByIDns6/zNCeJy5vQp73rjAeLo/ANP9aLndvcrHX7m7WE/hNFK5IoivWxzOi+tle0yN275bTsJyFKsicW2mytJEwbCPM1Bxr/p8sVSeYXgUjf8qm1bDrdjltztFEMH6PssmFNQR+8w8uLE/vLQ9Hxox4XxhMu7/NOUGK6W65Ha9T8JH9X1RDKJRU5qnUFXSZVIFVzqFBL3ZCs6PMtZ7uiaOWozA3yi1mN4GO5jRKHsZP1ky9C6mZi1mHTUDLiw6/igm/IJyi1u6UEdKovMPADNElCxD/v9OFixJbLhIFvouLynnunSPFuhqPujpjJhNB6xiD7a1O1WIvzPPiLWTzFLZ04mU77SZ/wRNh9k90hInyihtlx74cqvegrjjhZOTGkd4SD8mXUnE3Mqw+9cXuMqAUUXWyik/UR6XGtLemOfCKEShwORuIIGmjzd+o2o4kYnu7Xd2KUEyv78eYY8pxEbZS1+i/k3onFqKQbMVXXjcQJlQYyFOZ1pv5cGDfMIcx3i8lYIi8I3zVBfT2UYi6XR1nb/kW31Zz9aXUXCGNQId39fuebYWa2DUpFYH8HYKnFXTC/z8zJkgIrQ3mAugyi0HMxuS3vvFAYXymaVbuXJ+nSTLQI+noVAPlQDiE7/c+4kJ3KgT7mrjBFnjYGXjphU8EJFGuFsDlWfA83SI6yjkbF5Mnhrlevk53j7MxUpFVk8TCNQWotM2qzsSPhOIuCW5LYuRLVBjshof0RjrQpIUEVd0AiFROa4M7KSiDC91tS36u23XyIER2sTPJROzYMBA0fYwgi/1H53X1Y7AYxAKflySBVC2BQTmmfOAQBG4bI6jv74KAvf3BsKxA9V+W4Ih7tdraqH6C/85HXuc+epANoU4FDQLEOQe3ARrVjMFAFEvoyNVWRDzJ89EZzvKYiphB+HMsmUFTsOTzBY6H1PoFmtYqrBN7qYvvqGDaXvbh6INgNDN3SMMvFrUuJf39TmZSNMSXi8FqWOCUuOHRTbBRPo8rtodWl0NkqCyixwiytAAgA6o8wWYeUQOf4al1bDQPJCuK+ojvgcgs36kW9yhXCcQDift1zkBotXb2rgRu6AsgRJDZ6dEZgyHx1leZVJ65d//d4pTKwlPUXBmUazQpYZNYk8qZXEWN3lsoOvZ0hGqC27ieice9v0Tl35Y4WW1lTphu/sGiG3G4FERDpskBpLppYVoCQQDp6lzunsUuFQBNjECdk8FZ6B9+kHfij7pYC6CcQCFqVqRveGDHVzQHrTOzn1v9tvn5vdhDxuhNpev4fW7brxc9RtMtuEj5Eiv4duZvdw0k/Nzh8LIKJ1gphoqRGl1t3FxaMh/G7g6kYvIEW/zyvNS2V/bCMipF0QLb098cJSld0gjFhbXE5kfelno9GGima06pv6/ip8kCGfKCebbaSOOdgn2FNrZxbtUPWXgzqn3b/RSbyQ5nqAdoigffD6ksZfY6yt/jrH/2S01e3y2dYo4KCgz0Sy5s076g46CfdWVguiKCVBYhWTqokVFLsUkrjNDz2qXM6Q61LQldATuQOIO/fZ0TD1B8iNI6Lhk0zmBsRiu7g5uCsDgnyV8RX9b4f9lSYcLC8zFy2V92DB7G54SLaFRWN8t0gOR4MHmHaVxf28i184VadrH83RTwByMw=="
+  },
+  "decoded": {
+    "date": "2026-12-01",
+    "x": [
+      "北京新发地农副产品批发市场信息中心",
+      "天津何庄子农产品批发市场",
+      "天津碧城农产品批发市场",
+      "天津韩家墅海吉星农产品物流有限公司",
+      "山西省晋城市绿欣农产品贸易有限公司",
+      "山西汾阳市晋阳农副产品批发市场",
+      "山西太原丈子头农产品物流园（原城东利民）",
+      "内蒙古呼和浩特市东瓦窑农副产品批发市场有限责任公司",
+      "内蒙包头市友谊蔬菜批发市场",
+      "内蒙古呼和浩特保全庄农副产品批发市场",
+      "南京农副产品物流配送中心有限公司",
+      "天长市永福农副产品批发市场",
+      "北海果业砀山惠丰市场有限公司",
+      "青岛抚顺路蔬菜副食品批发市场股份有限公司",
+      "黄淮农产品股份有限公司",
+      "西藏领峰农副产品经营管理有限公司",
+      "武威昊天农产品交易市场暨仓储物流中心",
+      "青藏高原农副产品集散中心",
+      "乌鲁木齐北园春果业经营管理有限责任公司",
+      "新疆绿珠九鼎农产品经营管理有限公司",
+      "新疆兵团第五师三和农副产品综合批发市场",
+      "新疆九鼎盛和果品经营管理有限公司"
+    ],
+    "y": [
+      5.68,
+      4,
+      5.1,
+      5.4,
+      5.9,
+      5.2,
+      5.3,
+      7,
+      4.2,
+      7.3,
+      4.5,
+      3.6,
+      4,
+      7.5,
+      4.1,
+      4.8,
+      6.2,
+      4.6,
+      6.8,
+      4.8,
+      6.5,
+      5.8
+    ]
+  }
+}

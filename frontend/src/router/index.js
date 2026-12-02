@@ -6,6 +6,7 @@ const routes = [
   {
     path: '/', component: () => import('../layout/MainLayout.vue'), redirect: '/warehouse',
     children: [
+      { path: 'prices', component: () => import('../views/PriceMonitorView.vue'), meta: { title: '粮价监测' } },
 { path: 'warehouse', component: () => import('../views/WarehouseView.vue'), props: { section: 'home' }, meta: { title: '工作台' } },
 { path: 'warehouse/documents', component: () => import('../views/WarehouseView.vue'), props: { section: 'documents' }, meta: { title: '业务单据' } },
 { path: 'warehouse/inventory', component: () => import('../views/WarehouseView.vue'), props: { section: 'inventory' }, meta: { title: '库存台账' } },

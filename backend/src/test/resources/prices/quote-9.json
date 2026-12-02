@@ -1,0 +1,49 @@
+{
+  "variety": "玉米",
+  "id": "9",
+  "response": {
+    "code": 0,
+    "msg": "success",
+    "timestamp": 1796140166427,
+    "data": "9jmnujfn5a9kvkn50p9kZbEyilr07x6VntaOtKcwPaoJkMwUhlKV1yp/QB5CtubBDHOXnW1iRoaYvZL62rnmXjkLm2QksEhCpDoroUA5NgS9VPQlga08DWAJIDlx2WDKmH7R67a8bYxc3x7dUvdhAqCVEdwpYru7wVrwvXrALPunj1O6BEPveiZuzvvvP2hHzIYWt86bTpzPI9lDBxQKDyBW9umsMfmY+Ply8AWFqE1e9080gIjQF/fDcsh6Ky4Qxsr7s0bmWg36QluZDVEm1iMP42oTnezUviWr9xm/DnBUDPsaRp93aVsMxX03el/RXvtSf80c+VXerI3mIsED4XzRZOxw9P2cym9WDHkQBPIL35XMARW43JxWaaYoRqDagCF5iY1vbvMOXNk6BRpCCm/6QbHlRXa0PQ6+qF2w30JyKFRTaEl3ArGKkT0vV/XQnyyLl8zk7gupJg74gz/9o4pNnkE4Q0SJs5aX0b2yrZLwgGEb588RJsiibsEXCLnmmzBBmSRjvYi793n0bqUFV4c2TqMXrPmQUxCRMCU3Xy7n+iwkgc/6LkM4cv40O/o2s9VQGd0b7vC9W1KIq4tHOn3oYuJ3s+6bTmmj5wqOc63Nap83Vq8JxYiHBW+90iyb0Esq6uxioTWa5yZjCk8gMXZV0mpHyqABWS17Ql/9AFQrmqil9cBU+S3hp4EsVuHLLAH3yXT3aL7sYnvzFJZbM14ukYKK7SfFxM7OYCJgfaL0ee/TGVGAeflvdGNl95BmuYRLbkCX4dJVKzI4eLG/jNF34Vdpg9QVWnBpBPcOFZ9GFFZiSYzCxfWScwZMTm8I+SGZ6GRjJduREA/ZMj3ubWvoSE1B2Eg9k6X9iKW8KLq6Y7zAbTTwwygftiQ1JN50dBN4jZoLKQ7Kijp06cFFeov4BFLamiTTk2AHLGxMonXM0bvzYSDJduOF5UzFG5dRW4Zi2y/BqFzVzxYm4Ec7vz5WV0uAzi5TAVjvfI31tklth3uzMfoqbSUR5BfS09dwIXTGqb38VevRIcKf7eMpjEh0DpVXWbZZuV9Mjby6bX4pbtmhiojzyBzUy2T9Kty+JR6IlPS0q5io35VgqV2WsnyN/MFag2nwEcMbvr6Pmdhn1VZAO4oxZ78tttAZc4ce8It/UcxngO5IoSX8"
+  },
+  "decoded": {
+    "date": "2026-12-01",
+    "x": [
+      "北京朝阳区大洋路综合市场",
+      "天津碧城农产品批发市场",
+      "扶余市三井子园区市场建设运营有限公司",
+      "上海农产品中心批发市场经营管理有限公司",
+      "徐州农副产品中心批发市场",
+      "江苏凌家塘市场发展有限公司",
+      "江苏苏州南环桥农副产品批发市场",
+      "江苏无锡朝阳农产品大市场",
+      "浙江嘉兴蔬菜批发交易市场",
+      "江西南方粮食交易市场",
+      "红星实业集团有限公司红星农副产品大市场",
+      "达州市复兴市场管理有限责任公司",
+      "西藏领峰农副产品经营管理有限公司",
+      "甘肃省定西市安定马铃薯综合交易中心",
+      "陇西县清吉洋芋批发交易市场有限责任公司",
+      "青海西宁仁杰粮油批发市场有限公司"
+    ],
+    "y": [
+      3.5,
+      3.6,
+      1.82,
+      5,
+      5,
+      2.8,
+      2.2,
+      3.02,
+      2.92,
+      2.5,
+      3.6,
+      3.9,
+      9,
+      2.3,
+      1.94,
+      3.4
+    ]
+  }
+}

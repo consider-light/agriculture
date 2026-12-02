@@ -1,0 +1,19 @@
+{
+  "variety": "早籼稻",
+  "id": "1444",
+  "response": {
+    "code": 0,
+    "msg": "success",
+    "timestamp": 1796140057915,
+    "data": "kjjm6kxcm6yxwhqvRGl58CHKTXKkesss4mZp0CXPOZXxbssXdt6Y8cq5c2PgHjtDX6AevRcTmd6zZmp9grt57sptnpMPtR/xL8pcRu7ZL6R4RRk3d/6CQQDEdxM="
+  },
+  "decoded": {
+    "date": "2026-12-01",
+    "x": [
+      "江西南方粮食交易市场"
+    ],
+    "y": [
+      2.2
+    ]
+  }
+}

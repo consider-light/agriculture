@@ -135,3 +135,7 @@ Vue 3、Vite、Element Plus、ECharts、Spring Boot 3.3.5、Java21、Maven3.9、
 database/erp_complete_schema.sql 用于空 MySQL 库，也可由 JPA 初始化。WarehouseSeed 提供配套演示期初数据。
 database/real_data_import.sql、generated_sim_data.sql、gen_more_data.py 是历史辅助资料，默认启动不会执行；其中历史来源描述未在本次独立核查，请勿把它们当作已验证的真实经营数据。新增 ERP 演示统一使用 generate_erp_demo.py。
 仓房库存 wh_balance 与供应链辅助的 inventory 账套独立，不应将二者直接相加。
+
+## 全国粮价监测
+
+管理后台新增「粮价监测」，访问 `/prices`。支持稻谷（早籼稻子类）、小麦原粮、玉米、大米的官方行情、独立日价/旬价走势、中国报价分布地图与历史保存。详见[数据口径与运行说明](docs/PRICE_MONITOR.md)和[部署验收报告](docs/PRICE_MONITOR_ACCEPTANCE.md)。

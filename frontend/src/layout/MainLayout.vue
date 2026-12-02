@@ -8,6 +8,7 @@
   <el-menu-item index="/warehouse/batches"><el-icon><Box/></el-icon><template #title>批次与库龄</template></el-menu-item>
   <el-menu-item index="/warehouse/environment"><el-icon><Monitor/></el-icon><template #title>温湿度监测</template></el-menu-item>
   <el-menu-item index="/warehouse/reports"><el-icon><TrendCharts/></el-icon><template #title>统计报表</template></el-menu-item>
+  <el-menu-item index="/prices"><el-icon><TrendCharts/></el-icon><template #title>粮价监测</template></el-menu-item>
   <el-menu-item v-if="auth.isAdmin" index="/warehouse/settings"><el-icon><SetUp/></el-icon><template #title>基础资料</template></el-menu-item>
 <el-sub-menu index="network"><template #title><el-icon><Connection/></el-icon><span>供应链辅助</span></template><el-menu-item index="/basic-data">网络资料</el-menu-item><el-menu-item index="/alerts">网络告警</el-menu-item><el-menu-item v-if="auth.isDispatcher" index="/dispatch">调度建议</el-menu-item><el-menu-item v-if="auth.isAdmin||auth.user?.role==='NODE_MANAGER'" index="/state-data">网络状态</el-menu-item><el-menu-item v-if="auth.isAdmin" index="/rules">风险规则</el-menu-item></el-sub-menu>
   <el-sub-menu v-if="auth.isAdmin" index="system"><template #title><el-icon><Tools/></el-icon><span>系统管理</span></template><el-menu-item index="/users">用户权限</el-menu-item><el-menu-item index="/configs">系统配置</el-menu-item><el-menu-item index="/logs">操作日志</el-menu-item></el-sub-menu>
