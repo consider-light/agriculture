@@ -11,6 +11,7 @@ import static com.grainshield.warehouse.WarehouseDtos.*;
 @RestController @RequestMapping("/api/warehouse") @RequiredArgsConstructor
 public class WarehouseController {
  private final WarehouseService service;
+ private final ReversalService reversal;
  private <T> ApiResponse<T> ok(T value){return ApiResponse.ok(value);}
  @GetMapping("/overview") public Object overview(){return ok(service.overview());}
  @GetMapping("/rooms") public Object rooms(){return ok(service.roomList());}
@@ -36,4 +37,7 @@ public class WarehouseController {
  @GetMapping("/movements") public Object movements(@RequestParam(required=false)Long roomId,@RequestParam(required=false)Long grainId,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate start,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate end){return ok(service.movementList(roomId,grainId,start,end));}
  @GetMapping("/reports") public Object reports(@RequestParam(required=false)Long roomId,@RequestParam(required=false)Long grainId,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate start,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate end){return ok(service.report(roomId,grainId,start,end));}
  @GetMapping("/reports/export") public ResponseEntity<byte[]> export(@RequestParam(required=false)Long roomId,@RequestParam(required=false)Long grainId,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate start,@RequestParam(required=false)@DateTimeFormat(iso=DateTimeFormat.ISO.DATE)LocalDate end){return ResponseEntity.ok().header("Content-Disposition","attachment; filename=warehouse-report.csv").contentType(MediaType.parseMediaType("text/csv;charset=UTF-8")).body(service.export(roomId,grainId,start,end));}
+ @GetMapping("/reversible") @PreAuthorize("hasRole('ADMIN')") public Object reversible(@RequestParam(required=false)Long roomId){return ok(reversal.reversible(roomId));}
+ @GetMapping("/reversals") @PreAuthorize("hasRole('ADMIN')") public Object reversals(){return ok(reversal.history());}
+ @PostMapping("/reversals") @PreAuthorize("hasRole('ADMIN')") public Object reverse(@Valid @RequestBody ReversalInput in){return ok(reversal.reverse(in.movementId(),in.reason()));}
 }

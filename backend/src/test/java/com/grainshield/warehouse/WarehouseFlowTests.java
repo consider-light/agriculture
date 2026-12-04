@@ -162,5 +162,46 @@ class WarehouseFlowTests {
  @Test @DisplayName("WB23 登录错误返回401而非500") void wrongLogin()throws Exception{
   call(null,HttpMethod.POST,"/api/auth/login",m("username","admin","password","wrong-password")).andExpect(status().isUnauthorized());
  }
+ private long movementId(long room,String direction)throws Exception{
+  for(JsonNode n:ok("admin",HttpMethod.GET,"/api/warehouse/movements?roomId="+room,null))if(direction.equals(n.get("direction").asText()))return n.get("id").asLong();
+  throw new IllegalStateException("未找到流水");
+ }
+ private ResultActions reverse(String who,long movementId,String reason)throws Exception{
+  return call(who,HttpMethod.POST,"/api/warehouse/reversals",m("movementId",movementId,"reason",reason));
+ }
+ @Test @DisplayName("WB24 入库整单还原与重复拒绝") void reverseReceipt()throws Exception{
+  long r=room(true,"100");receive(r,"20","RV-IN");long id=movementId(r,"IN");
+  JsonNode res=ok("admin",HttpMethod.POST,"/api/warehouse/reversals",m("movementId",id,"reason","录入数量错误"));
+  assertTrue(res.get("reversalDocumentNo").asText().startsWith("HZ"));
+  eq("0",stock(r));
+  eq("0",ok("admin",HttpMethod.GET,"/api/warehouse/batches?roomId="+r,null).get(0).get("remaining").decimalValue());
+  reverse("admin",id,"重复还原").andExpect(status().isBadRequest());eq("0",stock(r));
+  assertEquals(2,ok("admin",HttpMethod.GET,"/api/warehouse/movements?roomId="+r,null).size());
+ }
+ @Test @DisplayName("WB25 出库还原按原批次回补") void reverseOutbound()throws Exception{
+  long r=room(true,"100");receive(r,"20","RV-OUT");decide(request(r,"5"),"APPROVE");eq("15",stock(r));
+  long id=movementId(r,"OUT");
+  ok("admin",HttpMethod.POST,"/api/warehouse/reversals",m("movementId",id,"reason","客户取消出库"));
+  eq("20",stock(r));
+  eq("20",ok("admin",HttpMethod.GET,"/api/warehouse/batches?roomId="+r,null).get(0).get("remaining").decimalValue());
+  assertEquals(1,ok("admin",HttpMethod.GET,"/api/warehouse/reversible?roomId="+r,null).size());
+ }
+ @Test @DisplayName("WB26 超三天与越权均拒绝") void reverseWindowAndRole()throws Exception{
+  long r=room(true,"100");
+  ok("admin",HttpMethod.POST,"/api/warehouse/receipts",receipt(r,"5","OLD",LocalDate.now().minusDays(3),LocalDate.now().minusDays(8),key()));
+  long id=movementId(r,"IN");
+  reverse("admin",id,"超过期限").andExpect(status().isBadRequest());
+  boolean listed=false;for(JsonNode n:ok("admin",HttpMethod.GET,"/api/warehouse/reversible",null))if(n.get("id").asLong()==id)listed=true;
+  assertFalse(listed,"超期单据不应出现在可还原列表");
+  long fresh=room(true,"100");receive(fresh,"5","NEW-ONE");long okId=movementId(fresh,"IN");
+  reverse("node",okId,"越权还原").andExpect(status().isForbidden());
+  eq("5",stock(fresh));
+ }
+ @Test @DisplayName("WB27 批次已被后续消耗时拒绝整单还原") void reverseBlockedByDependency()throws Exception{
+  long r=room(true,"100");receive(r,"20","DEP");long inId=movementId(r,"IN");
+  decide(request(r,"15"),"APPROVE");eq("5",stock(r));
+  reverse("admin",inId,"库存已被使用").andExpect(status().isBadRequest());
+  eq("5",stock(r));
+ }
 }
 

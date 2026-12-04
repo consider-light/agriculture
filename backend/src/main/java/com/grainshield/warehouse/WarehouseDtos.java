@@ -22,4 +22,5 @@ public final class WarehouseDtos {
  public record ThresholdInput(@NotNull Long roomId,@NotNull Long grainId,@NotNull @DecimalMin("0") @Digits(integer=9,fraction=2) BigDecimal minStock){}
  public record ReadingInput(@NotNull Long roomId,@NotNull @DecimalMin("-30") @DecimalMax("80") BigDecimal temperature,@NotNull @DecimalMin("0") @DecimalMax("100") BigDecimal humidity){}
  public record DecisionInput(@NotBlank @Pattern(regexp="APPROVE|REJECT") String decision,@Size(max=300) String note){}
+ public record ReversalInput(@NotNull Long movementId,@NotBlank @Size(max=300) String reason){}
 }

@@ -16,6 +16,7 @@ import static com.grainshield.warehouse.WarehouseDtos.*;
 public class WarehouseService {
  private final RoomRepo rooms; private final GrainRepo grains; private final BalanceRepo balances;
  private final BatchRepo batches; private final MovementRepo movements; private final OutboundRepo outbounds;
+ private final MovementLineRepo lines;
  private final TransferRepo transfers; private final ReadingRepo readings; private final SupplyNodeRepository nodes;
  private final CurrentUserService users; private final AccessService access; private final OperationLogService logs;
  private final StockAlertService stockAlerts;
@@ -94,12 +95,13 @@ public class WarehouseService {
   Movement v=new Movement();v.setRoom(r);v.setGrain(g);v.setDirection(kind);v.setDelta(delta);v.setBusinessDate(day);v.setRequestKey(key);v.setDocumentNo(doc(kind));v.setOperatorName(users.username());v.setBatchDetails(trace);v.setRemark(remark);return movements.save(v);
  }
  private Map<String,Object> movementView(Movement v){var row=identity(v.getRoom(),v.getGrain());row.putAll(m("id",v.getId(),"documentNo",v.getDocumentNo(),"direction",v.getDirection(),"delta",v.getDelta(),"businessDate",v.getBusinessDate(),"operator",v.getOperatorName(),"batchDetails",v.getBatchDetails(),"remark",v.getRemark()));return row;}
+ private MovementLine line(Movement move,Batch batch,BigDecimal qty){var l=new MovementLine();l.setMovement(move);l.setBatch(batch);l.setQuantity(qty);return l;}
  public Map<String,Object> receipt(ReceiptInput in){
   keeper();Room r=lock(in.roomId());Grain g=grain(in.grainId());BigDecimal q=StockMath.positive(in.quantity());date(in.businessDate());check(!in.productionDate().isAfter(in.businessDate()),"生产日期晚于入库日期");
   String key="IN:"+in.requestKey();var old=movements.findByRequestKey(key);
   if(old.isPresent()){var v=old.get();check(v.getRoom().getId().equals(r.getId())&&v.getGrain().getId().equals(g.getId())&&v.getDelta().compareTo(q)==0&&v.getBusinessDate().equals(in.businessDate())&&v.getBatchDetails().equals(in.batchNo()),"重复请求的业务内容发生变化");var b=missing(batches.findByRoomIdAndGrainIdAndBatchNo(r.getId(),g.getId(),in.batchNo()));check(b.getProductionDate().equals(in.productionDate()),"重复请求生产日期变化");return movementView(v);}
-  Balance b=balance(r,g);b.setQuantity(StockMath.afterIn(b.getQuantity(),total(r),q,r.getCapacity()));receiveBatch(r,g,in.batchNo(),in.productionDate(),in.businessDate(),q);balances.save(b);stockAlerts.evaluate(r,g);
-  Movement v=movement(r,g,"IN",q,in.businessDate(),key,in.batchNo(),in.remark());log("入库",v.getDocumentNo());return movementView(v);
+  Balance b=balance(r,g);b.setQuantity(StockMath.afterIn(b.getQuantity(),total(r),q,r.getCapacity()));Batch nb=receiveBatch(r,g,in.batchNo(),in.productionDate(),in.businessDate(),q);balances.save(b);stockAlerts.evaluate(r,g);
+  Movement v=movement(r,g,"IN",q,in.businessDate(),key,in.batchNo(),in.remark());lines.save(line(v,nb,q));log("入库",v.getDocumentNo());return movementView(v);
  }
 
  private Map<String,Object> outboundView(Outbound v){var row=identity(v.getRoom(),v.getGrain());row.putAll(m("id",v.getId(),"documentNo",v.getDocumentNo(),"quantity",v.getQuantity(),"businessDate",v.getBusinessDate(),"status",v.getStatus(),"requestedBy",v.getRequestedBy(),"reviewedBy",v.getReviewedBy(),"reviewedAt",v.getReviewedAt(),"remark",v.getRemark(),"reviewNote",v.getReviewNote()));return row;}
@@ -112,7 +114,7 @@ public class WarehouseService {
   admin();Outbound v=missing(outbounds.locked(id));String target="APPROVE".equals(in.decision())?"APPROVED":"REJECTED";
   if(v.getStatus().equals(target))return outboundView(v);check(v.getStatus().equals("PENDING"),"该申请已经处理");
   Room r=lock(v.getRoom().getId());if(target.equals("APPROVED")){
-   Balance b=balance(r,v.getGrain());b.setQuantity(StockMath.afterOut(b.getQuantity(),v.getQuantity()));String trace=trace(consume(r,v.getGrain(),v.getQuantity()));balances.save(b);stockAlerts.evaluate(r,v.getGrain());movement(r,v.getGrain(),"OUT",v.getQuantity().negate(),v.getBusinessDate(),"OUT:"+id,trace,v.getRemark());
+   Balance b=balance(r,v.getGrain());b.setQuantity(StockMath.afterOut(b.getQuantity(),v.getQuantity()));List<Allocation> parts=consume(r,v.getGrain(),v.getQuantity());String trace=trace(parts);balances.save(b);stockAlerts.evaluate(r,v.getGrain());Movement mv=movement(r,v.getGrain(),"OUT",v.getQuantity().negate(),v.getBusinessDate(),"OUT:"+id,trace,v.getRemark());for(Allocation p:parts)lines.save(line(mv,p.batch(),p.quantity()));
   }v.setStatus(target);v.setReviewedBy(users.username());v.setReviewedAt(LocalDateTime.now());v.setReviewNote(in.note());outbounds.save(v);log("出库审批",v.getDocumentNo()+":"+target);return outboundView(v);
  }
  public List<Map<String,Object>> outboundList(){return outbounds.findAll().stream().filter(v->visible(v.getRoom())).map(this::outboundView).toList();}
@@ -123,8 +125,8 @@ public class WarehouseService {
   Room from=first.getId().equals(in.sourceRoomId())?first:second,to=first==from?second:first;Grain g=grain(in.grainId());BigDecimal q=StockMath.positive(in.quantity());date(in.businessDate());
   var old=transfers.findByRequestKey(in.requestKey());if(old.isPresent()){var v=old.get();check(v.getSourceRoom().getId().equals(from.getId())&&v.getTargetRoom().getId().equals(to.getId())&&v.getGrain().getId().equals(g.getId())&&v.getQuantity().compareTo(q)==0&&v.getBusinessDate().equals(in.businessDate()),"重复调拨内容变化");return transferView(v);}
   Balance a=balance(from,g),b=balance(to,g);a.setQuantity(StockMath.afterOut(a.getQuantity(),q));b.setQuantity(StockMath.afterIn(b.getQuantity(),total(to),q,to.getCapacity()));
-  List<Allocation> parts=consume(from,g,q);for(Allocation p:parts)receiveBatch(to,g,p.batch().getBatchNo(),p.batch().getProductionDate(),p.batch().getReceivedOn(),p.quantity());
-  balances.save(a);balances.save(b);stockAlerts.evaluate(from,g);stockAlerts.evaluate(to,g);String trace=trace(parts);movement(from,g,"TRANSFER_OUT",q.negate(),in.businessDate(),"TR:"+in.requestKey()+":OUT",trace,in.remark());movement(to,g,"TRANSFER_IN",q,in.businessDate(),"TR:"+in.requestKey()+":IN",trace,in.remark());
+  List<Allocation> parts=consume(from,g,q);List<Batch> received=new ArrayList<>();for(Allocation p:parts)received.add(receiveBatch(to,g,p.batch().getBatchNo(),p.batch().getProductionDate(),p.batch().getReceivedOn(),p.quantity()));
+  balances.save(a);balances.save(b);stockAlerts.evaluate(from,g);stockAlerts.evaluate(to,g);String trace=trace(parts);Movement outMove=movement(from,g,"TRANSFER_OUT",q.negate(),in.businessDate(),"TR:"+in.requestKey()+":OUT",trace,in.remark());Movement inMove=movement(to,g,"TRANSFER_IN",q,in.businessDate(),"TR:"+in.requestKey()+":IN",trace,in.remark());for(int i=0;i<parts.size();i++){lines.save(line(outMove,parts.get(i).batch(),parts.get(i).quantity()));lines.save(line(inMove,received.get(i),parts.get(i).quantity()));}
   Transfer v=new Transfer();v.setSourceRoom(from);v.setTargetRoom(to);v.setGrain(g);v.setQuantity(q);v.setBusinessDate(in.businessDate());v.setRequestKey(in.requestKey());v.setDocumentNo(doc("DB"));v.setOperatorName(users.username());v.setRemark(in.remark());transfers.save(v);log("跨库调拨",v.getDocumentNo());return transferView(v);
  }
  public List<Map<String,Object>> transferList(){return transfers.findAll().stream().filter(v->visible(v.getSourceRoom())&&visible(v.getTargetRoom())).map(this::transferView).toList();}
